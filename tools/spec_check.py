@@ -24,10 +24,10 @@ HASHES = ROOT / "spec" / "studio_validation_hashes.json"
 DOCS = "https://create.roblox.com/docs/art/accessories/specifications.md"
 UGCV = Path("/Applications/RobloxStudio.app/Contents/Resources/ExtraContent/LuaPackages/Packages/_Index/UGCValidation/UGCValidation")
 WATCHED = [
-    "validation/validateMeshBounds.lua",
+    "validationFolders/MeshBoundsValid/MeshBoundsValid.lua",
     "validation/validateThumbnailConfiguration.lua",
     "validation/validateMeshPartAccessory.lua",
-    "validation/validateMeshTriangles.lua",
+    "validationFolders/TriangleCountBounded/TriangleCountBounded.lua",
     "util/createMeshPartAccessorySchema.lua",
     "util/ValidationRulesUtil.lua",
     "validationFolders/AttributesAllowed/AttributesAllowed.lua",
